@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" role="img" aria-labelledby="title desc">
+  <title id="title">Scali.dev</title><desc id="desc">Tecnologia para o seu negócio.</desc>
+  <g fill="none" stroke="#00F57A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M78 44 34 80l44 36M140 44l44 36-44 36M125 24 94 136"/>
+  </g>
+  <text x="215" y="96" fill="#F5F5F5" font-family="Poppins,Arial,sans-serif" font-size="70" font-weight="600">Scali.<tspan fill="#00F57A">DEV</tspan></text>
+  <text x="220" y="127" fill="#F5F5F5" font-family="Poppins,Arial,sans-serif" font-size="15" letter-spacing="2.5">TECNOLOGIA PARA O SEU NEGÓCIO.</text>
+</svg>

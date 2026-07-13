@@ -1,0 +1,27 @@
+{
+  "name": "@scali-dev/scali-ui",
+  "version": "1.0.0",
+  "description": "Design system privado e oficial da Scali.dev.",
+  "private": true,
+  "type": "module",
+  "files": [
+    "resources/dist"
+  ],
+  "exports": {
+    "./css": "./resources/dist/scali-ui.css",
+    "./js": "./resources/dist/scali-ui.js",
+    "./images/*": "./resources/dist/images/*",
+    "./icons/*": "./resources/dist/icons/*"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "check": "npm run build"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

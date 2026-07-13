@@ -1,0 +1,13 @@
+/.agents/
+/.codex/
+/.git/
+/config/
+/src/
+/tests/
+/vendor/
+/resources/src/
+/resources/static/
+composer.json
+composer.lock
+phpunit.xml
+vite.config.js
